@@ -1,0 +1,42 @@
+{
+  "description": "Delay configuration for simulated network delay in control inputs",
+  "bandwidth_limit": 1e9,
+  "delay_periods": [
+    {
+      "start_time": 5.0,
+      "end_time": 15.0,
+      "delay_mean": 50.0,
+      "delay_stddev": 5.0,
+      "description": "Light delay: 50ms mean delay from 5s to 15s"
+    },
+    {
+      "start_time": 30.0,
+      "end_time": 45.0,
+      "delay_mean": 150.0,
+      "delay_stddev": 20.0,
+      "description": "Moderate delay: 150ms mean delay from 30s to 45s"
+    },
+    {
+      "start_time": 60.0,
+      "end_time": 75.0,
+      "delay_mean": 300.0,
+      "delay_stddev": 50.0,
+      "description": "Heavy delay: 300ms mean delay from 60s to 75s"
+    },
+    {
+      "start_time": 90.0,
+      "end_time": 100.0,
+      "delay_mean": 500.0,
+      "delay_stddev": 100.0,
+      "description": "Severe delay: 500ms mean delay from 90s to 100s"
+    }
+  ],
+  "notes": [
+    "bandwidth_limit: Maximum bandwidth in packets/s (default: 1e12, effectively unlimited)",
+    "start_time and end_time are in seconds of simulation time",
+    "delay_mean and delay_stddev are in milliseconds",
+    "You can add unlimited delay periods",
+    "Periods can overlap - the first matching period will be used",
+    "When not in any delay period, zero delay is applied"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "description": "Bandwidth-limited scenario - simulates constrained network",
+  "bandwidth_limit": 1000.0,
+  "delay_periods": [
+    {
+      "start_time": 10.0,
+      "end_time": 30.0,
+      "delay_mean": 200.0,
+      "delay_stddev": 30.0,
+      "description": "200ms delay with 1000 packets/s bandwidth limit - packets may drop"
+    },
+    {
+      "start_time": 40.0,
+      "end_time": 60.0,
+      "delay_mean": 500.0,
+      "delay_stddev": 50.0,
+      "description": "500ms delay with bandwidth limit - high packet loss expected"
+    }
+  ],
+  "notes": [
+    "This configuration demonstrates bandwidth limiting",
+    "With bandwidth_limit=1000 and high delays, packet drops are expected",
+    "Useful for testing robustness under extreme network conditions"
+  ]
+}

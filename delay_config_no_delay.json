@@ -1,0 +1,5 @@
+{
+  "description": "No delay - testing baseline performance",
+  "bandwidth_limit": 1e9,
+  "delay_periods": []
+}
